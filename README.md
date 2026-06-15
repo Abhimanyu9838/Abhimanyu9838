@@ -8,8 +8,9 @@ Email Me 👉 ✉️ **abhimanyuverma964877@gmail.com** For Collaboration/Projec
 <img 
   align="right"
   alt="coding"
-  width="350"
-  src="https://camo.githubusercontent.com/d972b3fdd96f5bcda3cb22db4be78c78db577b6a4aa58d779523cc1f598f1e8d/68747470733a2f2f63646e2e6472696262626c652e636f6d2f75736572732f3733303730332f73637265656e73686f74732f363538313234332f6176656e746f2e676966"
+  width="420"
+  height="350" 
+  src="https://camo.githubusercontent.com/62cf3b1249cb16e770ea25bb3e7a12925f50065e8aa4bd0b26e805b2a10b7689/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f6d61782f313336302f302a37513379765349765f7430696f4a2d5a2e676966"
   style="box-shadow: 0 4px 15px rgba(0,0,0,0.3); border-radius:10px;"
 />
 
